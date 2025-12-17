@@ -1,0 +1,44 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login {
+  background-color: rgba(255, 255, 255, 0.1);
+  justify-content: center;
+  color: #000000;
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+}
+
+.buttonEnter {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+p {
+  font-size: small;
+  margin: 10px 0px 0px 15px;
+}
+
+/* @keyframes floatUp {
+  0% { transform: translateY(0) }
+  100% { transform: translateY(-6px) }
+}
+
+.floating {
+  animation: floatUp 0.6s ease-in-out infinite alternate;
+} */
+
